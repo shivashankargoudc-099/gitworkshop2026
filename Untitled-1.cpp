@@ -1,0 +1,13 @@
+#include<iostream>
+using namesoace std;
+int main()
+{
+    int n=5,b=n,fact=1;
+    while(n>0)
+    {
+        fact=fact*n;
+        n--;
+    }
+    cout<<"factorial of "<<b<<"is "<<fact;
+return 0;
+}}
